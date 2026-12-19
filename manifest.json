@@ -1,0 +1,40 @@
+{
+  "images": [
+    {
+      "src": "images/airvolt-gs-mountain.jpg",
+      "alt": "AIRVOLT GS – Schweizer Alpen",
+      "caption": "AIRVOLT GS – Schweizer Alpen",
+      "source_dimensions": "1536x1024"
+    },
+    {
+      "src": "images/airvolt-cyberflow-red.jpg",
+      "alt": "AIRVOLT CYBERFLOW – Red Edition",
+      "caption": "AIRVOLT CYBERFLOW – Red Edition",
+      "source_dimensions": "1536x581"
+    },
+    {
+      "src": "images/airvolt-cyberflow-dark.jpg",
+      "alt": "AIRVOLT CYBERFLOW – Dark Concept",
+      "caption": "AIRVOLT CYBERFLOW – Dark Concept",
+      "source_dimensions": "1536x599"
+    },
+    {
+      "src": "images/airvolt-cyberflow-blue.jpg",
+      "alt": "AIRVOLT CYBERFLOW – Blue Concept",
+      "caption": "AIRVOLT CYBERFLOW – Blue Concept",
+      "source_dimensions": "1536x587"
+    },
+    {
+      "src": "images/airvolt-carbon-concept.jpg",
+      "alt": "AIRVOLT – Carbon Concept",
+      "caption": "AIRVOLT – Carbon Concept",
+      "source_dimensions": "1536x1024"
+    },
+    {
+      "src": "images/airvolt-arv-brand.jpg",
+      "alt": "ARV / AIRVOLT – Markenmotiv",
+      "caption": "ARV / AIRVOLT – Markenmotiv",
+      "source_dimensions": "1536x608"
+    }
+  ]
+}
